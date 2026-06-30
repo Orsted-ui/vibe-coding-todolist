@@ -1,0 +1,26 @@
+# 数据文件
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# cx_Freeze
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
